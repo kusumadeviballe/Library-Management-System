@@ -1,0 +1,102 @@
+/* ===== Global Page Style ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ece9e6, #ffffff);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* ===== Header ===== */
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+}
+
+/* ===== Container ===== */
+.container {
+    display: flex;
+    margin: 20px;
+}
+
+/* ===== Vertical Menu ===== */
+.vertical-menu {
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+}
+
+.vertical-menu .menu-item {
+    background: #3498db;
+    color: white;
+    padding: 14px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    text-align: left;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+}
+
+/* Dot before menu text */
+.vertical-menu .menu-item::before {
+    content: "•";
+    margin-right: 8px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.vertical-menu .menu-item:hover {
+    background: #2980b9;
+    transform: translateX(5px);
+}
+
+/* Different colors for each */
+.vertical-menu .home { background: #e74c3c; }
+.vertical-menu .books { background: #2ecc71; }
+.vertical-menu .members { background: #1abc9c; }
+.vertical-menu .borrow { background: #f39c12; }
+
+.vertical-menu .home:hover { background: #c0392b; }
+.vertical-menu .books:hover { background: #27ae60; }
+.vertical-menu .members:hover { background: #16a085; }
+.vertical-menu .borrow:hover { background: #d35400; }
+
+/* ===== Main Content ===== */
+.content {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    margin-left: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Buttons ===== */
+button {
+    background: #2ecc71;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2ecc71;
+}

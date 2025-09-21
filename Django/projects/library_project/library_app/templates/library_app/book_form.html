@@ -1,0 +1,11 @@
+{% extends 'library_app/home.html' %}
+
+{% block content %}
+<h2>Add/Edit Book</h2>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save</button><br><br>
+</form>
+{% endblock %}

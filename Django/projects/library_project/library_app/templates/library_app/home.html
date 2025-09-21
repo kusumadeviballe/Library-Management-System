@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LIBRARY MANAGEMENT</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'library_app/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1><center>📚 LIBRARY MANAGEMENT SYSTEM</center></h1>
+    </header>
+
+    <div class="container">
+        <!-- Vertical Menu -->
+        <nav class="vertical-menu">
+            <a href="{% url 'home' %}" class="menu-item home">Home</a><br>
+            <a href="{% url 'book_list' %}" class="menu-item books">Books</a><br>
+            <a href="{% url 'member_list' %}" class="menu-item members">Members</a><br>
+            <a href="{% url 'borrow_list' %}" class="menu-item borrow">Borrow Records</a>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="content">
+            {% block content %}
+            <p><h2>Welcome to the Library Management System!</h2></p>
+            {% endblock %}
+        </div>
+    </div>
+</body>
+</html>

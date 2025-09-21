@@ -1,0 +1,27 @@
+{% extends 'library_app/home.html' %}
+
+{% block content %}
+<h2>Borrow Records</h2>
+<a href="{% url 'borrow_add' %}"><button>Add Borrow Record</button></a>
+
+<table>
+    <!-- <tr>
+        <th>Member</th>
+        <th>Book</th>
+        <th>Borrow Date</th>
+        <th>Return Date</th>
+    </tr> -->
+    {% for record in records %}
+    <tr>
+        <td>{{ record.member.name }}</td>
+        <td>{{ record.book.title }}</td>
+        <td>{{ record.borrow_date }}</td>
+        <td>{{ record.return_date|default:"Not returned" }}</td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="4">No borrow records yet.</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
